@@ -9,6 +9,7 @@
 | **[一个字的一生](https://ivan666jjj.github.io/yigezi/)** | 输入一个字，一页看完甲骨文 → 小篆 → 繁体 → 简体的形 · 音 · 义 · 族四维对照 | 10,249 小篆 · 1,425 甲骨文 · 9,815 条《说文》 · 7,964 中古音｜104★ |
 | **[小焕的小篆输入法](https://github.com/Ivan666jjj/xiaozhuan-ime)** | macOS 原生输入法：拼音出篆形 + 部件反查 + 《说文》540 部检索；另附 Windows / 安卓的 Rime 方案 | 4 个 Release · 35 项自动化验收 |
 | **[古籍 OCR 工具集](https://github.com/Ivan666jjj/guji-tools)** | 繁体 / 竖排 / 生僻字的古籍扫描 PDF 识别、批量 OCR、按学科归类 | 纯 Python，跨平台 |
+| **[开放 AI 电影计划](https://ivan666jjj.github.io/open-ai-film/)** | 用开源协作做一部电影：剧本、分镜、静帧、声音全部公开，全球认领镜头，公开署名 | 项目页已上线 · 概念片筹备中 |
 
 ## 研究方向
 
