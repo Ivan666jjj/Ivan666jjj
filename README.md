@@ -1,27 +1,34 @@
-# 严毓焕 · Yan Yuhuan
+# 严毓焕 · Ivan666jjj
 
-古文字学 × 数字人文。把汉字字形、音韵与《说文》整理成查得到、带得走、能复现的数据与工具。
+**古文字数据工程与评测** · 中国人民大学文学院 汉语言文学（古文字学方向）2025 级
 
-## 代表作
+> 把甲骨文、金文、简牍、小篆的字形，连同释文、音韵、训诂，做成可训练、可评测、可交付的语料与评测集。
 
-| 项目 | 做什么 | 规模 / 状态 |
+[作品集](https://ivan666jjj.github.io/digital-humanities/) ｜ [一页纸作品集 PDF](https://ivan666jjj.github.io/digital-humanities/profile.pdf) ｜ [1416578309@qq.com](mailto:1416578309@qq.com)
+
+## 代表项目
+
+| 项目 | 内容 | 规模 / 状态 |
 |---|---|---|
-| **[一个字的一生](https://ivan666jjj.github.io/yigezi/)** | 输入一个字，一页看完甲骨文 → 小篆 → 繁体 → 简体的形 · 音 · 义 · 族四维对照 | 10,249 小篆 · 1,425 甲骨文 · 9,815 条《说文》 · 7,964 中古音｜104★ |
-| **[小焕的小篆输入法](https://github.com/Ivan666jjj/xiaozhuan-ime)** | macOS 原生输入法：拼音出篆形 + 部件反查 + 《说文》540 部检索；另附 Windows / 安卓的 Rime 方案 | 4 个 Release · 35 项自动化验收 |
-| **[古籍 OCR 工具集](https://github.com/Ivan666jjj/guji-tools)** | 繁体 / 竖排 / 生僻字的古籍扫描 PDF 识别、批量 OCR、按学科归类 | 纯 Python，跨平台 |
-| **[开放 AI 电影计划](https://ivan666jjj.github.io/open-ai-film/)** | 用开源协作做一部电影：剧本、分镜、静帧、声音全部公开，全球认领镜头，公开署名 | 项目页已上线 · 概念片筹备中 |
+| **[一个字的一生](https://ivan666jjj.github.io/yigezi/)** | 输入一个汉字，一页看完甲骨文 → 小篆 → 繁体 → 简体的形 · 音 · 义 · 族四维对照 | 10,249 小篆 · 1,425 甲骨文 · 9,815 条《说文》 · 7,964 中古音 · 2,963 上古音 · 740 组谐声；**153★ / 29 fork** |
+| **[圆明园数字复原计划](https://ivan666jjj.github.io/yuanmingyuan-restoration/)** | AI 考据复原 + 公有领域图像 + 可核验证据链 + 3D | **116 景开放（107 已复原 / 9 待修复；107 景带 3D 模型）**；**146★ / 8 fork** |
+| **[字形表义性 Benchmark](https://github.com/Ivan666jjj/shuowen-glyph-benchmark)** | 造字 / 释字 / 可学性 / 结构指标四任务的可复现评测 | 5 seeds 0.575±0.053；跨模型 0.500–0.635；释字关键词命中 0.970；RSA 0.313 / CKA 0.108 |
+| **[面向简牍残字的候选检索](https://github.com/Ivan666jjj/jiandu-glyph-retrieval)** | 按简切分 / 排除同简 / 超参冻结的评估协议 | DeepJiandu 7,416 图 / 99,852 标注 / 2,242 类；单张 RTX 4090 全表复现 |
 
-## 研究方向
+## 技术栈
 
-- 《左传》与先秦世族
-- 古文字数字化：字形数据、字体工程、实验方法的可复现性
-- 冻结大语言模型之间的通信涌现与"可学性"检验
+Python（OpenCV · PyTorch · 训练 / 评测全链路）· Rust · Swift（macOS / iOS / Android）· Astro · 纯静态前端
 
-## 数据与规范
+## 学术与商业验证
 
-各项目的数据来源、授权与已知局限均写在自身的 `THIRD_PARTY_NOTICES.md` 与 README 中。
-**查不到的数据一律留空（显示「—」），不编造。**
+- DH2027 投稿：短论文 1 篇 + 海报 3 张
+- 阿里晓天睿士专家认证通过；与杭州数典科技签署《专家数据承揽合同》（2026-12-18）
+
+## 可合作
+
+① 古文字 / 汉字数据评测集共建　② 字形与音韵数据授权　③ 学术数据工程与可复现流程
 
 ## 联系
 
-📮 1416578309@qq.com
+- 邮箱：1416578309@qq.com
+- 作品集：https://ivan666jjj.github.io/digital-humanities/
