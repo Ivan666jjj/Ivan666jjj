@@ -12,8 +12,8 @@
 |---|---|---|
 | **[一个字的一生](https://ivan666jjj.github.io/yigezi/)** | 输入一个汉字，一页看完甲骨文 → 小篆 → 繁体 → 简体的形 · 音 · 义 · 族四维对照 | 10,249 小篆 · 1,425 甲骨文 · 9,815 条《说文》 · 7,964 中古音 · 2,963 上古音 · 740 组谐声；**153★ / 29 fork** |
 | **[圆明园数字复原计划](https://ivan666jjj.github.io/yuanmingyuan-restoration/)** | AI 考据复原 + 公有领域图像 + 可核验证据链 + 3D | **116 景开放（107 已复原 / 9 待修复；107 景带 3D 模型）**；**146★ / 8 fork** |
-| **[字形表义性 Benchmark](https://github.com/Ivan666jjj/shuowen-glyph-benchmark)** | 造字 / 释字 / 可学性 / 结构指标四任务的可复现评测 | 5 seeds 0.575±0.053；跨模型 0.500–0.635；释字关键词命中 0.970；RSA 0.313 / CKA 0.108 |
-| **[面向简牍残字的候选检索](https://github.com/Ivan666jjj/jiandu-glyph-retrieval)** | 按简切分 / 排除同简 / 超参冻结的评估协议 | DeepJiandu 7,416 图 / 99,852 标注 / 2,242 类；单张 RTX 4090 全表复现 |
+| **[字形表义性 Benchmark](https://github.com/han-dh/shuowen-glyph-benchmark)** | 造字 / 释字 / 可学性 / 结构指标四任务的可复现评测 | 5 seeds 0.575±0.053；跨模型 0.500–0.635；释字关键词命中 0.970；RSA 0.313 / CKA 0.108 |
+| **[面向简牍残字的候选检索](https://github.com/han-dh/jiandu-glyph-retrieval)** | 按简切分 / 排除同简 / 超参冻结的评估协议 | DeepJiandu 7,416 图 / 99,852 标注 / 2,242 类；单张 RTX 4090 全表复现 |
 
 ## 技术栈
 
